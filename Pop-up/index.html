@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Popups</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Exemplos de Popups</h1>
+
+ 
+  <button onclick="abrirLogin()">Popup Login</button>
+
+  <button onclick="abrirConfirmacao()">Popup Confirmação</button>
+
+  <button onclick="abrirCuriosidade()">Popup Curiosidade</button>
+
+  <button onclick="abrirAviso()">Popup Aviso</button>
+
+  <br><br>
+
+
+  <img src="https://picsum.photos/200"
+       class="imagem-pequena"
+       onclick="abrirImagem(this.src)">
+
+  <div id="popup" class="popup">
+
+    <div class="conteudo">
+
+      <span class="fechar" onclick="fecharPopup()">&times;</span>
+
+      <div id="popupConteudo"></div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
